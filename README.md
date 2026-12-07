@@ -3,7 +3,8 @@
 할 일을 퀘스트처럼 관리하는 게임형 투두 앱입니다.
 퀘스트를 끝내면 경험치가 쌓여 레벨이 오르고, 완료 기록은 GitHub 잔디처럼 표시됩니다.
  
-<img width="900" height="661" alt="image" src="https://github.com/user-attachments/assets/31962712-21d3-4431-b61f-5f5caf8acac2" />
+<img width="1728" height="962" alt="image" src="https://github.com/user-attachments/assets/7d6934cf-c860-4c53-99cc-678defd89c89" />
+
  
 ## 기능
  
